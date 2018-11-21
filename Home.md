@@ -5,21 +5,21 @@ This platform is designing as an interactive visual web-application, providing a
 
 ## Team members
 
-* Grigorieva Maria / National Research Center "Kurchatov Institute"
+* **Grigorieva Maria** / National Research Center "Kurchatov Institute"
 * * Data analysis, prototyping, project management, development
-* Titov Mikhail / National Research Center "Kurchatov Institute"
+* **Titov Mikhail** / National Research Center "Kurchatov Institute"
 * * Data Preparation & Machine Learning
-* Klimentov Alexei / Brookhaven National Laboratory
+* **Klimentov Alexei** / Brookhaven National Laboratory
 * * Expert Support
-* Pilyugin Victor / National Research Nuclear University MEPhI
+* **Pilyugin Victor** / National Research Nuclear University MEPhI
 * * Scientific administration
-* Milman Igal / National Research Nuclear University MEPhI
+* **Milman Igal** / National Research Nuclear University MEPhI
 * * Visualization and Visual Analytics tools
-* Galkin Timofei / National Research Nuclear University MEPhI
+* **Galkin Timofei** / National Research Nuclear University MEPhI
 * * Visualization and Visual Analytics tools
-* Korchuganova Tatiana / Tomsk Polytechnic University
+* **Korchuganova Tatiana** / Tomsk Polytechnic University
 * * Integration with ATLAS Monitoring system
-* Alekseev Alexander / Tomsk Polytechnic University
+* **Alekseev Alexander** / Tomsk Polytechnic University
 * * ElasticSearch Storage for Visual Analytics Platform
 
 ## Current implementation details
