@@ -24,7 +24,7 @@ This platform is designing as an interactive visual web-application, providing a
 
 ## Current implementation details
 
-* Web-application engine: Django
+* Web-application engine: Django (2.1.2)
 * CSS: Bootstrap 
 * Visualization libraries: Three.js, D3
 * Clustering methods: sklearn 
