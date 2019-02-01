@@ -1,21 +1,30 @@
 # Local instance (CentOS/Mac)
 Install PyCharm, it is important it supports DjangoServer
 Install python 3 into virtualenv and install Django package
+
 This example is for CentOS. You can find a example of how to do it on MacOS here: 
 https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux/
 
 ### Install Python 3 (e.g. 3.6) 
 > sudo yum install centos-release-scl
+
 > sudo yum install rh-python36
+
 > scl enable rh-python36 bash
 
 ### Create path for project, e.g. in home user directory
 > cd ~
+
 > mkdir PyCharmProjects 
+
 > cd PyCharmProjects
+
 > mkdir vap
+
 > scl enable rh-python36 bash
+
 > python -m venv virtualenv36
+
 
 ### Configuration of virtualenv and working inside
 > source virtualenv36/bin/activate
