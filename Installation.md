@@ -7,9 +7,7 @@ https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux/
 
 ### Install Python 3 (e.g. 3.6) 
 > sudo yum install centos-release-scl
-
 > sudo yum install rh-python36
-
 > scl enable rh-python36 bash
 
 ### Create path for project, e.g. in home user directory
