@@ -7,7 +7,9 @@ https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux/
 
 ### Install Python 3 (e.g. 3.6) 
 > sudo yum install centos-release-scl
+
 > sudo yum install rh-python36
+
 > scl enable rh-python36 bash
 
 ### Create path for project, e.g. in home user directory
@@ -26,7 +28,9 @@ https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux/
 
 ### Configuration of virtualenv and working inside
 > source virtualenv36/bin/activate
+
 > pip install django
+
 > exit
 
 ### Get project from GitHub - https://github.com/PanDAWMS/InVEx
@@ -59,23 +63,29 @@ After that you should be able to run project.
 [*] This file will contain sensitive information such as password to DB etc, therefore it is supposed to be kept secretly and distributed along developers separately. As of November 12, Maria and me (Tatiana) can provide it. 
 
 # Remotely using TPU server nosql.tpu.ru
+
 Install PyCharm, it is important it supports Django Server and remote interpreter
+
 get project from github https://github.com/PanDAWMS/vap
+
 Create a project in PyCharm
+
 Create pure python project with root project path where project from github is located
+
 Choose remote python interpreter:
+
 Go to File->Preferences -> Project -> Project interpreter, then add SSH interpreter (or Remote in older version of PyCharm)
-Host: nosql.tpu.ru
-Port: 22
-Username and Password - ask Sasha
-Path: /data/virtualenv36/bin/python3
+* Host: nosql.tpu.ru
+* Port: 22
+* Username and Password - ask Sasha
+* Path: /data/virtualenv36/bin/python3
 Deployment settings:
 Go to Tools -> Deployment -> Configuration, add new by pressing on +. 
-Type: SFTP
-SFTP host: nosql.tpu.ru
-Port: 22
-Root path [on nosql.tpu.ru] - /home/{your username}/
-Username and password - ask Sasha 
+* Type: SFTP
+* SFTP host: nosql.tpu.ru
+* Port: 22
+* Root path [on nosql.tpu.ru] - /home/{your username}/
+* Username and password - ask Sasha 
 Mappings tab: 
 Local path: e.g. [/home/tkorchug/PyCharmProjects/vap/]
 Deployment path on remote server: /vap - this is continuation of root path [on nosql.tpu.ru] 
