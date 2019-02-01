@@ -83,20 +83,29 @@ Create pure python project with root project path where project from github is l
 
 Go to: 
 > File->Preferences -> Project -> Project interpreter, 
+
 then add SSH interpreter (or Remote in older version of PyCharm)
 > Host: nosql.tpu.ru
+
 > Port: 22
+
 > Username and Password - ask Sasha
+
 > Path: /data/virtualenv36/bin/python3
 
 ### Deployment settings:
 Go to: 
 > Tools -> Deployment -> Configuration, 
+
 add new by pressing on +. 
 > Type: SFTP
+
 > SFTP host: nosql.tpu.ru
+
 > Port: 22
+
 > Root path [on nosql.tpu.ru] - /home/{your username}/
+
 > Username and password - ask Sasha 
 
 ### Mappings tab: 
@@ -112,15 +121,21 @@ Then you should be able to deploy all project files and folders to nosql.tou.ru 
 ### Enable Django for the project:
 Go to: 
 > File -> Preferences -> Languages&Frameworks -> Django -> Enable Django 
+
 and specify 3 paths:
 > Django Project Root =  e.g. /home/tkorchug/PyCharmProjects/vap/
+
 > Settings = core/settings
+
 > Manage Script =  e.g. /home/tkorchug/PyCharmProjects/vap/manage.py 
 
 ### Create Django Server:
 Go to: 
 > Run -> Edit Configurations
+
 add new one by pressing on + and choosing DjangoServer from a dropped down list
 > Host: nosql.tpu.ru 
+
 > Port: any, preferably from 8001 to 8079 to avoid using the same port by different users
+
 Check, that Python Interpreter is remote which was created in b)
