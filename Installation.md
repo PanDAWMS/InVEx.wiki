@@ -4,37 +4,45 @@ Install python 3 into virtualenv and install Django package
 This example is for CentOS. You can find a example of how to do it on MacOS here: 
 https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux/
 
-Install Python 3 (e.g. 3.6) 
-sudo yum install centos-release-scl
-sudo yum install rh-python36
-scl enable rh-python36 bash
+### Install Python 3 (e.g. 3.6) 
+> sudo yum install centos-release-scl
+> sudo yum install rh-python36
+> scl enable rh-python36 bash
 
-Create path for project, e.g. in home user directory
-cd ~
-mkdir PyCharmProjects 
-cd PyCharmProjects
-mkdir vap
-scl enable rh-python36 bash
-python -m venv virtualenv36
+### Create path for project, e.g. in home user directory
+> cd ~
+> mkdir PyCharmProjects 
+> cd PyCharmProjects
+> mkdir vap
+> scl enable rh-python36 bash
+> python -m venv virtualenv36
 
-Configuration of virtualenv and working inside
-source virtualenv36/bin/activate
-pip install django
-exit
-Get project from GitHub - https://github.com/PanDAWMS/vap
-git clone https://github.com/PanDAWMS/InVEx.git 
-Create a project in PyCharm
+### Configuration of virtualenv and working inside
+> source virtualenv36/bin/activate
+> pip install django
+> exit
+
+### Get project from GitHub - https://github.com/PanDAWMS/InVEx
+> git clone https://github.com/PanDAWMS/InVEx.git 
+
+### Create a project in PyCharm
 Create a pure python project in the created ~/PyCharmProjects/vap/ directory
-Choose Project interpreter: 
-Go to File->Preferences -> Project -> Project interpreter, then put the path to installed python3 into virtual environment (e.g. /home/tkorchug/PyCharmProjects/virtualenv36/) and python3 itself (/home/tkorchug/PyCharmProjects/virtualenv36/bin/python3). 
+
+### Choose Project interpreter: 
+Go to > File->Preferences -> Project -> Project interpreter, then put the path to installed python3 into virtual environment (e.g. > /home/tkorchug/PyCharmProjects/virtualenv36/) and python3 itself > (/home/tkorchug/PyCharmProjects/virtualenv36/bin/python3). 
+
 If everything is specified right you will see list of installed python packages, like Django and you can interactively install other. 
-Enable Django for the project:
+
+### Enable Django for the project:
 Go to File -> Preferences -> Languages&Frameworks -> Django -> Enable Django 
 and specify 3 paths:
-Django Project Root = e.g.  /home/tkorchug/PyCharmProjects/vap/
-Settings = core/settings
-Manage Script =  e.g.  /home/tkorchug/PyCharmProjects/vap/manage.py 
-Create Django Server:
+
+Django Project Root = e.g.  > /home/tkorchug/PyCharmProjects/vap/
+> Settings = core/settings
+
+Manage Script =  e.g.  > /home/tkorchug/PyCharmProjects/vap/manage.py 
+
+### Create Django Server:
 Go to Run -> Edit Configurations
 add new one by pressing on + and choosing DjangoServer from a dropped down list. 
 Copy and rename local.py-example to local.py, where put proper full path to django-sensitive-data file [*]. it must contain SECRET_KEY and DEBUG=True. Later it will contain DB or ES access data if we need it, etc.   
