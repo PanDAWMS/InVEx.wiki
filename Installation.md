@@ -1,6 +1,6 @@
 # Local instance (CentOS/Mac)
-Install PyCharm, it is important it supports DjangoServer
-Install python 3 into virtualenv and install Django package
+### Install PyCharm (it is important it supports DjangoServer)
+Install python3 into virtualenv and install Django package
 
 This example is for CentOS. You can find a example of how to do it on MacOS here: 
 https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux/
@@ -40,21 +40,27 @@ https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux/
 Create a pure python project in the created ~/PyCharmProjects/vap/ directory
 
 ### Choose Project interpreter: 
-Go to > File->Preferences -> Project -> Project interpreter, then put the path to installed python3 into virtual environment (e.g. > /home/tkorchug/PyCharmProjects/virtualenv36/) and python3 itself > (/home/tkorchug/PyCharmProjects/virtualenv36/bin/python3). 
+Go to:
+>  > File->Preferences -> Project -> Project interpreter, 
+then put the path to installed python3 into virtual environment (e.g. > /home/tkorchug/PyCharmProjects/virtualenv36/) and python3 itself > (/home/tkorchug/PyCharmProjects/virtualenv36/bin/python3). 
 
 If everything is specified right you will see list of installed python packages, like Django and you can interactively install other. 
 
 ### Enable Django for the project:
-Go to File -> Preferences -> Languages&Frameworks -> Django -> Enable Django 
+Go to:
+> File -> Preferences -> Languages&Frameworks -> Django -> Enable Django 
 and specify 3 paths:
 
-Django Project Root = e.g.  > /home/tkorchug/PyCharmProjects/vap/
+> Django Project Root = e.g.  > /home/tkorchug/PyCharmProjects/vap/
+
 > Settings = core/settings
 
-Manage Script =  e.g.  > /home/tkorchug/PyCharmProjects/vap/manage.py 
+> Manage Script =  e.g.  > /home/tkorchug/PyCharmProjects/vap/manage.py 
 
 ### Create Django Server:
-Go to Run -> Edit Configurations
+Go to: 
+> Run -> Edit Configurations
+
 add new one by pressing on + and choosing DjangoServer from a dropped down list. 
 Copy and rename local.py-example to local.py, where put proper full path to django-sensitive-data file [*]. it must contain SECRET_KEY and DEBUG=True. Later it will contain DB or ES access data if we need it, etc.   
 
@@ -64,41 +70,57 @@ After that you should be able to run project.
 
 # Remotely using TPU server nosql.tpu.ru
 
-Install PyCharm, it is important it supports Django Server and remote interpreter
+Install PyCharm (it is important it supports Django Server and remote interpreter)
 
-get project from github https://github.com/PanDAWMS/vap
+get project from 
+> github https://github.com/PvapMS/InVEx
 
-Create a project in PyCharm
+### Create a project in PyCharm
 
 Create pure python project with root project path where project from github is located
 
-Choose remote python interpreter:
+### Choose remote python interpreter:
 
-Go to File->Preferences -> Project -> Project interpreter, then add SSH interpreter (or Remote in older version of PyCharm)
-* Host: nosql.tpu.ru
-* Port: 22
-* Username and Password - ask Sasha
-* Path: /data/virtualenv36/bin/python3
-Deployment settings:
-Go to Tools -> Deployment -> Configuration, add new by pressing on +. 
-* Type: SFTP
-* SFTP host: nosql.tpu.ru
-* Port: 22
-* Root path [on nosql.tpu.ru] - /home/{your username}/
-* Username and password - ask Sasha 
-Mappings tab: 
-Local path: e.g. [/home/tkorchug/PyCharmProjects/vap/]
-Deployment path on remote server: /vap - this is continuation of root path [on nosql.tpu.ru] 
-Then you should be able to deploy all project files and folders to nosql.tou.ru by pressing Tools -> Deployment -> Upload to
-Enable Django for the project:
-Go to File -> Preferences -> Languages&Frameworks -> Django -> Enable Django 
+Go to: 
+> File->Preferences -> Project -> Project interpreter, 
+then add SSH interpreter (or Remote in older version of PyCharm)
+> Host: nosql.tpu.ru
+> Port: 22
+> Username and Password - ask Sasha
+> Path: /data/virtualenv36/bin/python3
+
+### Deployment settings:
+Go to: 
+> Tools -> Deployment -> Configuration, 
+add new by pressing on +. 
+> Type: SFTP
+> SFTP host: nosql.tpu.ru
+> Port: 22
+> Root path [on nosql.tpu.ru] - /home/{your username}/
+> Username and password - ask Sasha 
+
+### Mappings tab: 
+
+Local path: 
+> e.g. [/home/tkorchug/PyCharmProjects/InVEx/]
+Deployment path on remote server: 
+> /InVEx - this is continuation of root path [on nosql.tpu.ru] 
+
+Then you should be able to deploy all project files and folders to nosql.tou.ru by pressing: 
+> Tools -> Deployment -> Upload to
+
+### Enable Django for the project:
+Go to: 
+> File -> Preferences -> Languages&Frameworks -> Django -> Enable Django 
 and specify 3 paths:
-Django Project Root =  e.g. /home/tkorchug/PyCharmProjects/vap/
-Settings = core/settings
-Manage Script =  e.g. /home/tkorchug/PyCharmProjects/vap/manage.py 
-Create Django Server:
-Go to Run -> Edit Configurations
+> Django Project Root =  e.g. /home/tkorchug/PyCharmProjects/vap/
+> Settings = core/settings
+> Manage Script =  e.g. /home/tkorchug/PyCharmProjects/vap/manage.py 
+
+### Create Django Server:
+Go to: 
+> Run -> Edit Configurations
 add new one by pressing on + and choosing DjangoServer from a dropped down list
-Host: nosql.tpu.ru 
-Port: any, preferably from 8001 to 8079 to avoid using the same port by different users
+> Host: nosql.tpu.ru 
+> Port: any, preferably from 8001 to 8079 to avoid using the same port by different users
 Check, that Python Interpreter is remote which was created in b)
