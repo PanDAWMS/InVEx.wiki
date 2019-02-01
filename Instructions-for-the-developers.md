@@ -1,4 +1,3 @@
-# Instructions for the developers
 ## Django Project Structure (core)
  
 * `/calc` - the Python's classes, providing the operations with data samples
