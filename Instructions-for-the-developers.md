@@ -1,1 +1,3 @@
-Instructions for the developers
+# Instructions for the developers
+## Django Project Structure
+
