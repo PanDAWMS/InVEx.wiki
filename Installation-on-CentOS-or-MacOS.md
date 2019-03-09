@@ -1,5 +1,5 @@
-# Local instance (CentOS/Mac)
-### Install PyCharm (it is important it supports DjangoServer)
+# Installation of a local instance on a CentOS or Mac machine
+### Install PyCharm (it is important to support DjangoServer)
 Install python3 into virtualenv and install Django package
 
 This example is for CentOS. You can find a example of how to do it on MacOS here: 
@@ -31,6 +31,10 @@ https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux/
 
 `pip install django`
 
+`pip install pandas`
+
+`pip install sklearn`
+
 `exit`
 
 ### Get project from GitHub - https://github.com/PanDAWMS/InVEx
@@ -41,15 +45,15 @@ Create a pure python project in the created ~/PyCharmProjects/vap/ directory
 
 ### Choose Project interpreter: 
 Go to:
-`File->Preferences -> Project -> Project interpreter, `
+`File -> Settings -> Project -> Project interpreter, `
 
 then put the path to installed python3 into virtual environment (e.g. > /home/tkorchug/PyCharmProjects/virtualenv36/) and python3 itself > (/home/tkorchug/PyCharmProjects/virtualenv36/bin/python3). 
 
-If everything is specified right you will see list of installed python packages, like Django and you can interactively install other. 
+If everything is specified right you will see list of installed python packages, like Django and you can interactively install any other. 
 
 ### Enable Django for the project:
 Go to:
-`File -> Preferences -> Languages&Frameworks -> Django -> Enable Django `
+`File -> Settings -> Languages&Frameworks -> Django -> Enable Django`
 and specify 3 paths:
 
 `Django Project Root = e.g.  > /home/tkorchug/PyCharmProjects/InVEx/`
@@ -63,7 +67,7 @@ Go to:
 `Run -> Edit Configurations`
 
 add new one by pressing on + and choosing DjangoServer from a dropped down list. 
-Copy and rename local.py-example to local.py, where put proper full path to django-sensitive-data file [*]. it must contain SECRET_KEY and DEBUG=True. Later it will contain DB or ES access data if we need it, etc.   
+Copy and rename local.py-example.py to local.py (located in core/settings), where put proper full path to django-sensitive-data file [*]. it must contain SECRET_KEY and DEBUG=True. Later it will contain DB or ES access data if we need it, etc.   
 
 After that you should be able to run project.  
 
