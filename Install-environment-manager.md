@@ -43,6 +43,7 @@ dependencies:
   - cython=0.29.13
   - daal4py=2019.4
   - django=2.2.5
+  - h5py=2.9.0
   - kneed=0.4.2
   - numba=0.45.1
   - numpy=1.17.2
