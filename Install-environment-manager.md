@@ -41,18 +41,21 @@ channels:
   - defaults
 dependencies:
   - cython=0.29.13
+  - daal=2019.4
   - daal4py=2019.4
   - django=2.2.5
   - h5py=2.9.0
+  - hdf5=1.10.4
   - kneed=0.4.2
-  - numba=0.45.1
+  - numba=0.46.0
   - numpy=1.17.2
-  - pandas=0.25.1
-  - pip=19.2.3
+  - pandas=0.25.2
+  - pip=19.3.1
   - python=3.6.9
   - requests=2.22.0
   - scikit-learn=0.21.3
   - scipy=1.3.1
+  - sqlite=3.30.1
   - pip:
     - kmodes==0.10.1
 ```
